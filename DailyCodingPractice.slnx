@@ -1,5 +1,3 @@
 <Solution>
   <Project Path="DailyCodingPractice/DailyCodingPractice.csproj" />
-  <Project Path="Database/Database.csproj" Id="0623b9c6-df05-4a3e-8bb4-cac065f668a5" />
-  <Project Path="FrontEnd/FrontEnd.csproj" Id="bbcc3e59-91ae-4ec4-8e27-3bb1eaebe524" />
 </Solution>
