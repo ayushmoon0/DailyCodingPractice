@@ -1,4 +1,6 @@
-﻿namespace DailyCodingPractice.Entities
+﻿using Microsoft.VisualBasic;
+
+namespace DailyCodingPractice.Entities
 {
     internal class Student
     {

@@ -21,11 +21,11 @@ namespace DailyCodingPractice.Entities
 
         void Display()
         {
-            Console.WriteLine("=======Persion Details=======");
+            Console.WriteLine("=======Person Details=======");
             Console.WriteLine("Id \t:"+id);
             Console.WriteLine("Name \t:"+name);
             Console.WriteLine("Address :"+address);
-            Console.WriteLine("Phohne \t:"+phone);
+            Console.WriteLine("Phone \t:"+phone);
         }
         static void Main(string[] args)
         {
