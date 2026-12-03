@@ -4,12 +4,13 @@ using System.Text;
 
 namespace DailyCodingPractice.Inheritance.Day2
 {
-    internal class C:A,B
+   // internal class C:A,B
+        class C: A
     {
         static void Main(string[] args)
         {
             C obj = new C();
-            obj.Show();         //Class 'C' cannot have multiple base classes: 'A' and 'B'
+            //obj.Show();         //Class 'C' cannot have multiple base classes: 'A' and 'B'
         }
     }
     class A
