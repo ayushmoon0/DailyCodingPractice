@@ -36,7 +36,6 @@ namespace DailyCodingPractice.OperatorOverloading
             Console.WriteLine("\nResult Point =>\n------------");
             Point result = p1 + p2;
             Console.WriteLine(result);
-
         }
     }
 }

@@ -23,7 +23,6 @@ namespace DailyCodingPractice.OperatorOverloading
         {
             return m1.a != m2.a || m1.b != m2.b || m1.c != m2.c || m1.d != m2.d;
         }
-
     }
     class Matrix1App
     {
