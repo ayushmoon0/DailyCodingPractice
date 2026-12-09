@@ -1,9 +1,8 @@
-﻿
-using System;
+﻿using System;
 using System.Collections.Generic;
 using System.Text;
 
-namespace DailyCodingPractice.ConstructorOverloading
+namespace DailyCodingPractice.ConstructorOverloading.File1
 {
     internal class TimeApp
     {
