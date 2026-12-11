@@ -31,8 +31,8 @@
             int n = int.Parse(Console.ReadLine());
             int n1 = int.Parse(Console.ReadLine());
             BasicCalculator b = new BasicCalculator(n, n1);
-            Console.WriteLine("sum" + b.Add());
-            Console.WriteLine("sub" + b.Subtract());
+            Console.WriteLine("Sum: " + b.Add());
+            Console.WriteLine("Sub: " + b.Subtract());
 
         }
     }

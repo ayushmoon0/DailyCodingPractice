@@ -5,6 +5,6 @@
     <TargetFramework>net10.0</TargetFramework>
     <ImplicitUsings>enable</ImplicitUsings>
     <Nullable>enable</Nullable>
-	  <StartupObject>DailyCodingPractice.Interface.InterfaceFile2.BasicCalculator</StartupObject>
+	  <StartupObject>DailyCodingPractice.Interface.Structure.RectangleApp</StartupObject>
   </PropertyGroup>
 </Project>
