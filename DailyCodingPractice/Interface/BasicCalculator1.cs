@@ -1,0 +1,35 @@
+﻿interface IBasicCalculator
+{
+    public int Add();
+    public int Subtract();
+
+}
+class   Calculator1 : IBasicCalculator
+{
+    int a;
+    int b;
+    public Calculator1(int a, int b)
+    {
+        this.a = a;
+        this.b = b;
+
+    }
+    public int Add()
+    {
+        return a + b;
+    }
+    public int Subtract()
+    {
+        return a - b;
+    }
+    static void Main()
+    {
+        Console.WriteLine("Enter first number: ");
+        int n = int.Parse(Console.ReadLine());
+        int n1 = int.Parse(Console.ReadLine());
+        Calculator1 b = new Calculator1(n, n1);
+        Console.WriteLine("sum" + b.Add());
+        Console.WriteLine("sub" + b.Subtract());
+
+    }
+}
