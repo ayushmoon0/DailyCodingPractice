@@ -3,4 +3,5 @@
     <File Path="RunActiveCs.ps1" />
   </Folder>
   <Project Path="DailyCodingPractice/DailyCodingPractice.csproj" />
+  <Project Path="Q1_PublicMember/Q1_PublicMember.csproj" Id="d173ddd3-e535-43b0-90cb-9e08e6891776" />
 </Solution>

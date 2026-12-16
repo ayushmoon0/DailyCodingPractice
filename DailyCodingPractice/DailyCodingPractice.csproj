@@ -7,4 +7,8 @@
     <Nullable>enable</Nullable>
 	  <StartupObject>DailyCodingPractice.Interface.Structure.RectangleApp</StartupObject>
   </PropertyGroup>
+
+  <ItemGroup>
+    <Folder Include="Access Specifiers\" />
+  </ItemGroup>
 </Project>
