@@ -7,8 +7,4 @@
     <Nullable>enable</Nullable>
 	  <StartupObject>DailyCodingPractice.Finalizers.StudentApp</StartupObject>
   </PropertyGroup>
-
-  <ItemGroup>
-    <Folder Include="Access Specifiers\" />
-  </ItemGroup>
 </Project>

@@ -33,7 +33,7 @@
     <WarningLevel>4</WarningLevel>
   </PropertyGroup>
   <PropertyGroup>
-    <StartupObject>FinalizerProject.Finalizers.CarApp</StartupObject>
+    <StartupObject>FinalizerProject.Finalizers.FileHandlerApp</StartupObject>
   </PropertyGroup>
   <ItemGroup>
     <Reference Include="System" />
@@ -48,9 +48,14 @@
   <ItemGroup>
     <Compile Include="Finalizers\BookApp.cs" />
     <Compile Include="Finalizers\CarApp.cs" />
+    <Compile Include="Finalizers\CounterApp.cs" />
+    <Compile Include="Finalizers\DemoApp.cs" />
     <Compile Include="Finalizers\EmployeeApp.cs" />
+    <Compile Include="Finalizers\FileHandlerApp.cs" />
     <Compile Include="Finalizers\MobileApp.cs" />
+    <Compile Include="Finalizers\Person.cs" />
     <Compile Include="Finalizers\StudentApp.cs" />
+    <Compile Include="Finalizers\VehicleApp.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
   </ItemGroup>
   <ItemGroup>
