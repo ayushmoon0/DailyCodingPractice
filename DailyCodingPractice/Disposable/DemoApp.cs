@@ -11,6 +11,7 @@ namespace DailyCodingPractice.Disposable
             Demo demo = new Demo();
             Console.WriteLine("Object created.");
             demo.Dispose();
+            Console.WriteLine("Check-2");
         }
     }
     class Demo : IDisposable
