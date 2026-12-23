@@ -5,6 +5,7 @@
   <Project Path="AccessDemo1/AccessDemo1.csproj" Id="3d8a9ead-60df-47ff-ac2a-a923ee33e311" />
   <Project Path="AccessDemo3/AccessDemo3.vbproj" Id="1a8e01f2-150d-4f3a-89a3-bab44233de6e" />
   <Project Path="DailyCodingPractice/DailyCodingPractice.csproj" />
-  <Project Path="FinalizerProject/FinalizerProject.csproj" Id="4d8bc5dd-42c5-40c1-96e1-79be1c51d0d8" />
+  <Project Path="EnumConsole/EnumConsole.csproj" Id="2b2fc406-2e51-46c0-af17-f6608ec856e8" />
+  <Project Path="FinalizerProject/FrameworkProject.csproj" Id="4d8bc5dd-42c5-40c1-96e1-79be1c51d0d8" />
   <Project Path="Q1_PublicMember/Q1_PublicMember.csproj" Id="d173ddd3-e535-43b0-90cb-9e08e6891776" />
 </Solution>
