@@ -16,6 +16,7 @@ namespace DailyCodingPractice.Propertiess
             Console.WriteLine("Balance: " + acc.Balance);
             acc.Balance = 8000;
             Console.WriteLine("Balance: " + acc.Balance);
+            Console.WriteLine("Hello! My name is Ayush!!");
         }
     }
     class Account
